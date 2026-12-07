@@ -2,3 +2,7 @@ spring:
   mvc:
     problemdetails:
       enabled: true
+
+lockerline:
+  free-window-hours: ${FREE_WINDOW_HOURS:48}
+  code-hash-key: ${CODE_HASH_KEY:dev-only-change-me}
